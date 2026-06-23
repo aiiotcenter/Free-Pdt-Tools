@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreePDFTools</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <div class="logo"><span class="logo-heart">♥</span><span class="logo-text">FreePDFTools</span></div>
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">🌙</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <p class="hero-tag">Free Online PDF Tools</p>
+  <h1 class="hero-title">Every PDF tool you'll ever need</h1>
+  <p class="hero-sub">Merge, convert, compress, watermark and more — fast, free, no sign-up.</p>
+</section>
+<section class="tools-section" id="tools">
+  <h2 class="section-title">Choose a tool</h2>
+  <div class="tools-grid">
+    <div class="tool-card" data-tool="merge">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-3"/><polyline points="15 3 12 6 9 3"/><line x1="12" y1="6" x2="12" y2="13"/></svg></div>
+      <div class="tool-info"><h3>Merge PDF</h3><p>Combine multiple PDFs into one</p></div>
+    </div>
+    <div class="tool-card" data-tool="split">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="2" x2="12" y2="22"/><path d="M2 12l4-4m0 0l4 4m-4-4v8"/><path d="M22 12l-4-4m0 0l-4 4m4-4v8"/></svg></div>
+      <div class="tool-info"><h3>Split PDF</h3><p>Extract pages or split into separate files</p></div>
+    </div>
+    <div class="tool-card" data-tool="reorder">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/><polyline points="8 9 5 6 2 9"/><polyline points="8 15 5 18 2 15"/></svg></div>
+      <div class="tool-info"><h3>Reorder Pages</h3><p>Rearrange pages in any order</p></div>
+    </div>
+    <div class="tool-card" data-tool="compress">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div>
+      <div class="tool-info"><h3>Compress PDF</h3><p>Reduce file size while maintaining quality</p></div>
+    </div>
+    <div class="tool-card" data-tool="watermark">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="tool-info"><h3>Add Watermark</h3><p>Stamp custom text on every page</p></div>
+    </div>
+    <div class="tool-card" data-tool="pdf-to-word">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+      <div class="tool-info"><h3>PDF to Word</h3><p>Convert PDF to editable Word document</p></div>
+    </div>
+    <div class="tool-card" data-tool="images-to-pdf">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+      <div class="tool-info"><h3>Images to PDF</h3><p>Combine images into a single PDF</p></div>
+    </div>
+    <div class="tool-card" data-tool="pptx-to-pdf">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+      <div class="tool-info"><h3>PowerPoint to PDF</h3><p>Convert PPTX presentations to PDF</p></div>
+    </div>
+    <div class="tool-card" data-tool="number-pages">
+      <div class="tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div>
+      <div class="tool-info"><h3>Number Pages</h3><p>Add page numbers with custom style</p></div>
+    </div>
+  </div>
+</section>
+<section class="panel-section" id="panel-area">
+  <!-- MERGE -->
+  <div class="tool-panel" id="panel-merge">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Merge PDFs</h2><p>Upload multiple PDFs. Drag to reorder before merging.</p></div>
+    <div class="drop-zone" id="drop-merge"><div class="drop-icon">📄</div><p>Drag & drop PDF files here</p><span>or</span><label class="file-btn">Select Files<input type="file" multiple accept=".pdf" id="input-merge"></label><div class="file-list" id="list-merge"></div></div>
+    <button class="action-btn" id="btn-merge">Merge PDFs</button>
+  </div>
+  <!-- SPLIT -->
+  <div class="tool-panel" id="panel-split">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Split PDF</h2><p>Extract a range of pages or split every page into a separate file.</p></div>
+    <div class="drop-zone" id="drop-split"><div class="drop-icon">✂️</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-split"></label><div class="selected-file" id="selected-split"></div></div>
+    <div class="split-modes">
+      <label class="level-option"><input type="radio" name="split-mode" value="range" checked><span><strong>Extract pages</strong><small>e.g. 1-3, 5, 8-10</small></span></label>
+      <label class="level-option"><input type="radio" name="split-mode" value="every"><span><strong>Every page</strong><small>One PDF per page (ZIP)</small></span></label>
+    </div>
+    <div id="split-range-wrap" class="options-grid" style="grid-template-columns:1fr;"><div class="option-group"><label>Page ranges</label><input type="text" id="split-ranges" placeholder="e.g. 1-3, 5, 7-9"></div></div>
+    <button class="action-btn" id="btn-split">Split PDF</button>
+  </div>
+  <!-- REORDER -->
+  <div class="tool-panel" id="panel-reorder">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Reorder Pages</h2><p>Upload a PDF, then drag the page chips into your desired order.</p></div>
+    <div class="drop-zone" id="drop-reorder"><div class="drop-icon">🔀</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-reorder"></label><div class="selected-file" id="selected-reorder"></div></div>
+    <div id="reorder-chips" class="reorder-chips hidden"></div>
+    <p class="reorder-hint hidden" id="reorder-hint">Drag chips to reorder</p>
+    <button class="action-btn" id="btn-reorder" disabled>Apply Order & Download</button>
+  </div>
+  <!-- COMPRESS -->
+  <div class="tool-panel" id="panel-compress">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Compress PDF</h2><p>Reduce your PDF file size.</p></div>
+    <div class="drop-zone" id="drop-compress"><div class="drop-icon">🗜️</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-compress"></label><div class="selected-file" id="selected-compress"></div></div>
+    <div class="compress-levels">
+
+      <label class="level-option"><input type="radio" name="compress-level" value="high"><span><strong>Compress</strong><small>Reduce file size</small></span></label>
+    </div>
+    <div class="compress-stats hidden" id="compress-stats"></div>
+    <button class="action-btn" id="btn-compress">Compress PDF</button>
+  </div>
+  <!-- WATERMARK -->
+  <div class="tool-panel" id="panel-watermark">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Add Watermark</h2><p>Stamp diagonal text across every page.</p></div>
+    <div class="drop-zone" id="drop-watermark"><div class="drop-icon">🛡️</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-watermark"></label><div class="selected-file" id="selected-watermark"></div></div>
+    <div class="options-grid">
+      <div class="option-group"><label>Watermark text</label><input type="text" id="wm-text" value="CONFIDENTIAL"></div>
+      <div class="option-group"><label>Font size</label><input type="number" id="wm-size" value="48" min="12" max="120"></div>
+      <div class="option-group"><label>Opacity (0–1)</label><input type="number" id="wm-opacity" value="0.15" min="0.05" max="1" step="0.05"></div>
+      <div class="option-group"><label>Color</label><input type="color" id="wm-color" value="#888888"></div>
+    </div>
+    <button class="action-btn" id="btn-watermark">Add Watermark</button>
+  </div>
+  <!-- PDF TO WORD -->
+  <div class="tool-panel" id="panel-pdf-to-word">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>PDF to Word</h2><p>Convert your PDF to an editable Word document.</p></div>
+    <div class="drop-zone" id="drop-word"><div class="drop-icon">📑</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-word"></label><div class="selected-file" id="selected-word"></div></div>
+    <button class="action-btn" id="btn-word">Convert to Word</button>
+  </div>
+  <!-- IMAGES TO PDF -->
+  <div class="tool-panel" id="panel-images-to-pdf">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Images to PDF</h2><p>Combine JPG, PNG, and other images into one PDF.</p></div>
+    <div class="drop-zone" id="drop-images"><div class="drop-icon">🖼️</div><p>Drag & drop images here</p><span>or</span><label class="file-btn">Select Images<input type="file" multiple accept=".jpg,.jpeg,.png,.webp,.bmp,.tiff,.gif" id="input-images"></label><div class="file-list" id="list-images"></div></div>
+    <button class="action-btn" id="btn-images">Convert to PDF</button>
+  </div>
+  <!-- PPTX TO PDF -->
+  <div class="tool-panel" id="panel-pptx-to-pdf">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>PowerPoint to PDF</h2><p>Convert your PPTX presentation to PDF. Note: images and backgrounds are not rendered — text content only.</p></div>
+    <div class="drop-zone" id="drop-pptx"><div class="drop-icon">📊</div><p>Drag & drop a PPTX here</p><span>or</span><label class="file-btn">Select PPTX<input type="file" accept=".pptx" id="input-pptx"></label><div class="selected-file" id="selected-pptx"></div></div>
+    <button class="action-btn" id="btn-pptx">Convert to PDF</button>
+  </div>
+  <!-- NUMBER PAGES -->
+  <div class="tool-panel" id="panel-number-pages">
+    <div class="panel-header"><button class="back-btn">← Back</button><h2>Number Pages</h2><p>Add page numbers with custom position and format.</p></div>
+    <div class="drop-zone" id="drop-number"><div class="drop-icon">🔢</div><p>Drag & drop a PDF here</p><span>or</span><label class="file-btn">Select PDF<input type="file" accept=".pdf" id="input-number"></label><div class="selected-file" id="selected-number"></div></div>
+    <div class="options-grid">
+      <div class="option-group"><label>Position</label><select id="num-position"><option value="bottom-center">Bottom Center</option><option value="bottom-right">Bottom Right</option><option value="bottom-left">Bottom Left</option><option value="top-center">Top Center</option><option value="top-right">Top Right</option><option value="top-left">Top Left</option></select></div>
+      <div class="option-group"><label>Start number</label><input type="number" id="num-start" value="1" min="0"></div>
+      <div class="option-group"><label>Font size</label><input type="number" id="num-size" value="11" min="6" max="36"></div>
+      <div class="option-group"><label>Format</label><select id="num-format"><option value="{n}">1, 2, 3 …</option><option value="Page {n}">Page 1, Page 2 …</option><option value="- {n} -">- 1 -, - 2 - …</option><option value="{n} / {total}">1 / 10, 2 / 10 …</option></select></div>
+    </div>
+    <button class="action-btn" id="btn-number">Add Page Numbers</button>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="logo"><span class="logo-heart">♥</span><span class="logo-text">FreePDFTools</span></div>
+  <p>Free PDF tools — no sign-up, no ads.</p>
+</footer>
+<div class="toast" id="toast"></div>
+<div class="loading-overlay" id="loading"><div class="spinner"></div><p id="loading-msg">Processing…</p></div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
